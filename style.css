@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: url("bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.container {
+  background: #fff;
+  padding: 25px;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 12px;
+  border: none;
+  background: #667eea;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #b7bbc9;
+}
+
+.filter {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  padding: 2%;
+  text-align: center;
+}
+
+.filter button {
+  flex: 1;
+  margin: 0 3px;
+  font-size: 12px;
+}
+
+ul {
+  list-style: none;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+li {
+  background: #f1f1f1;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+}
+
+li:hover {
+  background: #e2e8f0;
+}
+
+li span {
+  cursor: pointer;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: green;
+}
+
+li button {
+  background: #e53e3e;
+  padding: 5px 8px;
+  font-size: 12px;
+}
+
+li button:hover {
+  background: #c53030;
+}
+
+/* Completed animation */
+.completed {
+  text-decoration: line-through;
+  color: green;
+  transition: 0.3s;
+}
+li span:active {
+  transform: scale(0.95);
+}
+li span {
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+li span:active {
+  transform: scale(0.95);
+}
+/* Glass effect container */
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  padding: 25px;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+/* Dark mode */
+body.dark {
+  background: #111;
+  color: white;
+}
+
+/* Button */
+.theme-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  background: white;
+}
+
+/* Dark mode container fix */
+body.dark .container {
+  background: rgba(0,0,0,0.4);
+}
